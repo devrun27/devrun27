@@ -1,8 +1,4 @@
-<h1 align="center">Eric Kim</h1>
-
-<p align="center">
-  Software Developer | Toronto, ON Canada
-</p>
+<h1 align="center">DEVRUN | Software Developer | Toronto, ON Canada</h1>
 
 <table align="center">
     <tr>
