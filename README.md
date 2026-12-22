@@ -1,19 +1,14 @@
 <h1 align="center">DEVRUN | Software Developer | Toronto, ON Canada</h1>
 
-<table align="center">
-    <tr>
-        <td width="38%" align="center" valign="middle">
-            <img width="100%"
-                src="https://github-stats-livid-three.vercel.app/streak?user=devrun27&theme=dark&palette=forest&motion=0"
-                alt="GitHub Stats" />
-        </td>
-        <td width="62%" align="center" valign="middle">
-            <img width="100%"
-                src="https://github-stats-livid-three.vercel.app/activity?user=devrun27&theme=dark&palette=forest&style=blocks&motion=0"
-                alt="GitHub Contributions" />
-        </td>
-    </tr>
-</table>
+<h2>Contributions</h2>
+
+<p align="center">
+  <img
+    src="https://ghchart.rshah.org/39d353/devrun27"
+    width="100%"
+    alt="GitHub Contributions"
+  />
+</p>
 
 ## Technical Background
 ![C](https://img.shields.io/badge/C-555555?style=flat-square&logo=c&logoColor=white)
