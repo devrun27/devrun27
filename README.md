@@ -8,12 +8,12 @@
     <tr>
         <td width="38%" align="center" valign="middle">
             <img width="100%"
-                src="https://github-stats-extended.vercel.app/api?username=devrun27&show_icons=true&include_all_commits=true&hide_rank=true&hide_border=true&bg_color=00000000&title_color=A3E635&icon_color=A3E635&text_color=C9D1D9&custom_title=Development%20Activity"
+                src="https://github-stats-livid-three.vercel.app/streak?user=devrun27&theme=dark&palette=forest&motion=0"
                 alt="GitHub Stats" />
         </td>
         <td width="62%" align="center" valign="middle">
             <img width="100%"
-                src="https://ghchart.rshah.org/devrun27"
+                src="https://github-stats-livid-three.vercel.app/activity?user=devrun27&theme=dark&palette=forest&style=blocks&motion=0"
                 alt="GitHub Contributions" />
         </td>
     </tr>
