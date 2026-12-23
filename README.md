@@ -1,35 +1,94 @@
-<h1 align="center">DEVRUN | Software Developer | Toronto, ON Canada</h1>
 
-<h2>Contributions</h2>
+<div align="center">
+  <h3>DEVRUN · Software Developer · Toronto, Canada</h3>
+  <sub>Web Development · Mobile Applications · Database Systems</sub>
+</div>
 
-<p align="center">
-  <img
-    src="https://ghchart.rshah.org/39d353/devrun27"
-    width="100%"
-    alt="GitHub Contributions"
-  />
-</p>
+<h3 align="center">Technical Background</h3>
 
-## Technical Background
-![C](https://img.shields.io/badge/C-555555?style=flat-square&logo=c&logoColor=white)
-![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white)
-![C#](https://img.shields.io/badge/C%23-68217A?style=flat-square)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![SQL](https://img.shields.io/badge/SQL-336791?style=flat-square)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
-![iOS](https://img.shields.io/badge/iOS-000000?style=flat-square&logo=apple&logoColor=white)
-![Android](https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=black)
-![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)
-![.NET](https://img.shields.io/badge/.NET-512BD4?style=flat-square&logo=dotnet&logoColor=white)
-![Windows](https://img.shields.io/badge/Windows-0078D4?style=flat-square)
-![Microsoft SQL Server](https://img.shields.io/badge/Microsoft_SQL_Server-CC2927?style=flat-square)
-![Oracle](https://img.shields.io/badge/Oracle-F80000?style=flat-square)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-![Visual Studio](https://img.shields.io/badge/Visual_Studio-5C2D91?style=flat-square)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat-square)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
+<div align="center">
+<table align="center" width="100%">
+  <tr>
+    <td width="450" align="center">
+      <strong>Languages</strong>
+      <br />
+      <img src="https://img.shields.io/badge/C-161B22?style=flat-square&logo=c&logoColor=A8B9CC" />
+      <img src="https://img.shields.io/badge/C%2B%2B-161B22?style=flat-square&logo=cplusplus&logoColor=00599C" />
+      <img width="16" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/csharp/csharp-original.svg" />
+      <img src="https://img.shields.io/badge/C%23-161B22?style=flat-square" />
+      <img src="https://img.shields.io/badge/Java-161B22?style=flat-square&logo=openjdk&logoColor=ED8B00" />
+      <br />
+      <img src="https://img.shields.io/badge/JavaScript-161B22?style=flat-square&logo=javascript&logoColor=F7DF1E" />
+      <img src="https://img.shields.io/badge/SQL-161B22?style=flat-square" />
+      <img src="https://img.shields.io/badge/HTML5-161B22?style=flat-square&logo=html5&logoColor=E34F26" />
+      <img src="https://img.shields.io/badge/CSS3-161B22?style=flat-square&logo=css&logoColor=1572B6" />
+    </td>
+    <td width="450" align="center">
+      <strong>Frameworks & Platforms</strong>
+      <br />
+      <img src="https://img.shields.io/badge/React-161B22?style=flat-square&logo=react&logoColor=61DAFB" />
+      <img src="https://img.shields.io/badge/Next.js-161B22?style=flat-square&logo=nextdotjs&logoColor=white" />
+      <img src="https://img.shields.io/badge/.NET-161B22?style=flat-square&logo=dotnet&logoColor=9B7BFF" />
+      <br />
+      <img src="https://img.shields.io/badge/Flutter-161B22?style=flat-square&logo=flutter&logoColor=54C5F8" />
+      <img src="https://img.shields.io/badge/iOS-161B22?style=flat-square&logo=apple&logoColor=white" />
+      <img src="https://img.shields.io/badge/Android-161B22?style=flat-square&logo=android&logoColor=3DDC84" />
+    </td>
+  </tr>
+  <tr>
+    <td width="450" align="center">
+      <strong>Database Systems</strong>
+      <br />
+      <img width="16" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/microsoftsqlserver/microsoftsqlserver-original.svg" />
+      <img src="https://img.shields.io/badge/Microsoft_SQL_Server-161B22?style=flat-square" />
+      <br />
+      <img width="16" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/oracle/oracle-original.svg" />
+      <img src="https://img.shields.io/badge/Oracle-161B22?style=flat-square" />
+      <img src="https://img.shields.io/badge/MySQL-161B22?style=flat-square&logo=mysql&logoColor=4479A1" />
+    </td>
+    <td width="450" align="center">
+      <strong>Development Environment</strong>
+      <br />
+      <img width="16" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/windows11/windows11-original.svg" />
+      <img src="https://img.shields.io/badge/Windows-161B22?style=flat-square" />
+      <img width="16" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/visualstudio/visualstudio-original.svg" />
+      <img src="https://img.shields.io/badge/Visual_Studio-161B22?style=flat-square" />
+      <br />
+      <img width="16" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vscode/vscode-original.svg" />
+      <img src="https://img.shields.io/badge/VS_Code-161B22?style=flat-square" />
+      <img src="https://img.shields.io/badge/Git-161B22?style=flat-square&logo=git&logoColor=F05032" />
+      <img src="https://img.shields.io/badge/GitHub-161B22?style=flat-square&logo=github&logoColor=white" />
+    </td>
+  </tr>
+</table>
+</div>
+
+<h3 align="center">Project History</h3>
+
+<div align="center">
+<table align="center" width="100%">
+  <tr>
+    <th width="140">Period</th>
+    <th width="400">Project & Description</th>
+    <th width="240">Tech Stack</th>
+    <th width="120">Status</th>
+  </tr>
+  <tr>
+    <td colspan="4" align="center">
+      <sub>No public projects listed yet.</sub>
+    </td>
+  </tr>
+</table>
+</div>
+
+<!-- PROJECT TEMPLATE
+<tr>
+  <td align="center">YYYY.MM</td>
+  <td>
+    <strong><a href="REPOSITORY_URL">Project Name</a></strong>
+    <br />Short project description.
+  </td>
+  <td align="center">Tech Stack</td>
+  <td align="center">Completed</td>
+</tr>
+-->
