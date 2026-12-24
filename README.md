@@ -1,4 +1,4 @@
-
+[![Hits](https://hits.sh/github.com/devrun27.svg?label=Visitors)](https://hits.sh/github.com/devrun27/)
 <div align="center">
   <h3>DEVRUN · Software Developer · Toronto, Canada</h3>
   <sub>Web Development · Mobile Applications · Database Systems</sub>
