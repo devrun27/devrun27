@@ -74,21 +74,14 @@
     <th width="120">Status</th>
   </tr>
   <tr>
-    <td colspan="4" align="center">
-      <sub>No public projects listed yet.</sub>
-    </td>
-  </tr>
+  <td align="center">2026.Dec/td>
+  <td>
+    <strong><a href="REPOSITORY_URL">EK Studio</a></strong>
+    <br /> Personal Brand Website Project
+  </td>
+  <td align="center">HTML, CSS , JS</td>
+  <td align="center">On Work</td>
+</tr>
 </table>
 </div>
 
-<!-- PROJECT TEMPLATE
-<tr>
-  <td align="center">YYYY.MM</td>
-  <td>
-    <strong><a href="REPOSITORY_URL">Project Name</a></strong>
-    <br />Short project description.
-  </td>
-  <td align="center">Tech Stack</td>
-  <td align="center">Completed</td>
-</tr>
--->
