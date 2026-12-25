@@ -76,7 +76,7 @@
   <tr>
   <td align="center">2026.Dec</td>
   <td>
-    <strong><a href="REPOSITORY_URL">EK Studio</a></strong>
+    <strong><a href="https://ekstudiodev.com">EK Studio</a></strong>
     <br /> Personal Brand Website Project
   </td>
   <td align="center">HTML, CSS , JS</td>
