@@ -80,7 +80,7 @@
     <br /> Personal Brand Website Project
   </td>
   <td align="center">HTML, CSS , JS</td>
-  <td align="center">On Work</td>
+  <td align="center">Published</td>
 </tr>
 </table>
 </div>
