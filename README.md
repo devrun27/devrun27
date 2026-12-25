@@ -74,7 +74,7 @@
     <th width="120">Status</th>
   </tr>
   <tr>
-  <td align="center">2026.Dec/td>
+  <td align="center">2026.Dec</td>
   <td>
     <strong><a href="REPOSITORY_URL">EK Studio</a></strong>
     <br /> Personal Brand Website Project
