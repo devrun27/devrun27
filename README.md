@@ -83,16 +83,6 @@
   <td align="center">HTML, CSS , JS</td>
   <td align="center">Published</td>
 </tr>
-
-<tr>
-  <td align="center">2026.Dec</td>
-  <td>
-    <strong><a href="https://ekstudiodev.com">EK Sushi</a></strong>
-    <br /> Portfolio Website
-  </td>
-  <td align="center">HTML, CSS , JS</td>
-  <td align="center">On Work</td>
-</tr>
 </table>
 </div>
 
