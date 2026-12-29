@@ -64,42 +64,5 @@
 </table>
 </div>
 
-<h3 align="center">Project History</h3>
 
-<div align="center">
-<table align="center" width="100%">
-  <tr>
-    <th width="140">Period</th>
-    <th width="400">Project & Description</th>
-    <th width="240">Tech Stack</th>
-    <th width="120">Status</th>
-  </tr>
-  <tr>
-  <td align="center">2026.Dec</td>
-  <td>
-    <strong><a href="https://ekstudiodev.com">EK Studio</a></strong>
-    <br /> Personal Brand Website Project
-  </td>
-  <td align="center">HTML, CSS , JS</td>
-  <td align="center">Published</td>
-</tr>
-</table>
-<!-- Refactoring -->
-<table align="center" width="100%">
-  <tr>
-    <th width="140">Period</th>
-    <th width="400">Project & Description</th>
-    <th width="240">Tech Stack</th>
-    <th width="120">Status</th>
-  </tr>
-  <tr>
-  <td align="center">2026.Dec.28</td>
-  <td>
-    <strong><a href="https://ekstudiodev.com">EK Studio</a></strong>
-    <br /> Personal Website Project
-  </td>
-  <td align="center">Next.js · TypeScript · Firebase · CSS Modules</td>
-  <td align="center">Published</td>
-</tr>
-</table>
-</div>
+
