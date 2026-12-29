@@ -93,7 +93,7 @@
     <th width="120">Status</th>
   </tr>
   <tr>
-  <td align="center">2026.Dec</td>
+  <td align="center">2026.Dec.28</td>
   <td>
     <strong><a href="https://ekstudiodev.com">EK Studio</a></strong>
     <br /> Personal Website Project
